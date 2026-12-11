@@ -31,7 +31,7 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
----
+```
 models.py
 from django.db import models
 from django.contrib import admin
@@ -54,7 +54,7 @@ class Vehicle_DBAdmin(admin.ModelAdmin):
 from .models import Vehicle_DB,Vehicle_DBAdmin
 admin.site.register(Vehicle_DB,Vehicle_DBAdmin)
 
----
+```
 ## OUTPUT
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d67871d2-67e2-4748-8720-1923690235d7" />
 
