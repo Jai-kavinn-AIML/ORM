@@ -56,8 +56,7 @@ admin.site.register(Vehicle_DB,Vehicle_DBAdmin)
 
 ```
 ## OUTPUT
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d67871d2-67e2-4748-8720-1923690235d7" />
-
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/0d7ffea3-91fa-4751-b716-edc96f73abc1" />
 
 
 ## RESULT
